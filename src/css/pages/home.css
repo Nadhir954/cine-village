@@ -1,0 +1,55 @@
+/* Bandeau d'accueil façon fronton de cinéma, avec rangée d'ampoules. */
+.hero {
+  position: relative;
+  padding-block: var(--space-7) var(--space-6);
+  background:
+    radial-gradient(ellipse at top, rgb(142 31 42 / 0.55), transparent 70%),
+    var(--color-bg);
+  border-bottom: 1px solid var(--color-border);
+  text-align: center;
+}
+
+.hero::before,
+.hero::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 10px;
+  background: radial-gradient(circle, var(--color-accent) 2.5px, transparent 3.5px) 0 0 / 22px 10px repeat-x;
+  opacity: 0.85;
+}
+
+.hero::before {
+  top: var(--space-3);
+}
+
+.hero::after {
+  bottom: var(--space-3);
+}
+
+.hero__kicker {
+  color: var(--color-accent);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.hero__title {
+  margin-block: var(--space-2) var(--space-4);
+  font-size: var(--text-3xl);
+}
+
+.hero__text {
+  max-width: 36rem;
+  margin: 0 auto var(--space-5);
+  color: var(--color-text-muted);
+  font-size: var(--text-lg);
+}
+
+@media (min-width: 48em) {
+  .hero {
+    padding-block: var(--space-8) var(--space-7);
+  }
+}

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Recherchez un film dans la base de données OMDb." />
+    <meta name="theme-color" content="#16110f" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/src/css/main.css" />
+    <title>Rechercher un film — Ciné Village</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Aller au contenu principal</a>
+
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="logo" href="index.html">
+          <span class="logo__mark" aria-hidden="true">★</span>
+          Ciné Village
+        </a>
+        <nav aria-label="Navigation principale">
+          <ul class="nav">
+            <li><a class="nav__link" href="index.html">À l'affiche</a></li>
+            <li><a class="nav__link" href="search.html" aria-current="page">Rechercher</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1" class="container section">
+      <h1 class="page-title">Rechercher un film</h1>
+
+      <form id="search-form" class="search" role="search" novalidate>
+        <label class="search__label" for="search-input">Titre du film (en version originale)</label>
+        <div class="search__field">
+          <svg class="search__icon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20">
+            <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2" />
+            <path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+          <input
+            id="search-input"
+            class="search__input"
+            type="search"
+            name="q"
+            placeholder="Ex. Guardians of the Galaxy"
+            autocomplete="off"
+            spellcheck="false"
+            aria-describedby="search-hint"
+            aria-controls="search-results"
+          />
+        </div>
+        <p id="search-hint" class="search__hint">
+          Les résultats s'affichent au fur et à mesure de la saisie. La base de données est en anglais.
+        </p>
+      </form>
+
+      <p id="search-status" class="status" role="status" aria-live="polite" hidden></p>
+
+      <section aria-label="Résultats de la recherche">
+        <ul id="search-results" class="movie-grid"></ul>
+      </section>
+
+      <div class="load-more">
+        <button id="search-load-more" class="button" type="button" hidden>Charger plus de résultats</button>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>Ciné Village · Données fournies par <a href="https://www.omdbapi.com/">OMDb API</a></p>
+        <p>Projet réalisé par Nadhir BEN SMIDA &amp; Kylian MATHORE</p>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/js/pages/search.js"></script>
+  </body>
+</html>

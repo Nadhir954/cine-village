@@ -1,0 +1,31 @@
+.status {
+  margin-bottom: var(--space-5);
+  color: var(--color-text-muted);
+}
+
+.status[data-type='loading']::before {
+  content: '';
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  margin-right: var(--space-2);
+  vertical-align: -0.15em;
+  border: 2px solid var(--color-border);
+  border-top-color: var(--color-accent);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+.status[data-type='error'] {
+  padding: var(--space-3) var(--space-4);
+  border-left: 4px solid var(--color-error);
+  border-radius: var(--radius-sm);
+  background: rgb(255 155 143 / 0.08);
+  color: var(--color-error);
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
