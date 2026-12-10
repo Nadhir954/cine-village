@@ -1,4 +1,4 @@
-# Ciné Village 🎬
+# Ciné Village 
 
 Application web du cinéma d'un petit village : elle présente les films à l'affiche, permet de rechercher un film et d'en consulter la fiche détaillée. Les données proviennent de l'[OMDb API](https://www.omdbapi.com/).
 
