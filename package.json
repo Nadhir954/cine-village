@@ -1,0 +1,22 @@
+{
+  "name": "cine-village",
+  "version": "1.0.0",
+  "description": "Application web du cinéma du village : films à l'affiche, recherche et fiches détaillées (données OMDb).",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "author": "Nadhir BEN SMIDA, Kylian MATHORE",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "vite": "^6.4.6"
+  },
+  "dependencies": {
+    "@fontsource-variable/fraunces": "^5.3.1",
+    "@fontsource-variable/inter": "^5.3.1"
+  }
+}
