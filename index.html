@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Ciné Village : découvrez les films à l'affiche de votre cinéma de village." />
+    <meta name="theme-color" content="#16110f" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/src/css/main.css" />
+    <title>À l'affiche — Ciné Village</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Aller au contenu principal</a>
+
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="logo" href="index.html">
+          <span class="logo__mark" aria-hidden="true">★</span>
+          Ciné Village
+        </a>
+        <nav aria-label="Navigation principale">
+          <ul class="nav">
+            <li><a class="nav__link" href="index.html" aria-current="page">À l'affiche</a></li>
+            <li><a class="nav__link" href="search.html">Rechercher</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container">
+          <p class="hero__kicker">Votre cinéma de proximité</p>
+          <h1 id="hero-title" class="hero__title">À l'affiche cette semaine</h1>
+          <p class="hero__text">
+            Les films du moment, sur grand écran, à deux pas de chez vous. Choisissez votre séance et
+            venez entre amis.
+          </p>
+          <a class="button button--ghost" href="search.html">Chercher un film</a>
+        </div>
+      </section>
+
+      <section class="container section" aria-labelledby="trending-title">
+        <h2 id="trending-title" class="section-heading">Tendances</h2>
+
+        <p id="trending-status" class="status" role="status" aria-live="polite" hidden></p>
+
+        <ul id="trending-list" class="movie-grid" aria-labelledby="trending-title"></ul>
+
+        <div class="load-more">
+          <button id="trending-load-more" class="button" type="button">Voir plus de films</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>Ciné Village · Données fournies par <a href="https://www.omdbapi.com/">OMDb API</a></p>
+        <p>Projet réalisé par Nadhir BEN SMIDA &amp; Kylian MATHORE</p>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/js/pages/home.js"></script>
+  </body>
+</html>
